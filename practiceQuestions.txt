@@ -1,0 +1,73 @@
+WEB TECHNOLOGY – PRACTICE QUESTION BANK : HTML, CSS & Basic JavaScript
+
+
+1.  What is HTML?
+2.  What is the full form of CSS?
+3.  What is the purpose of the
+    tag?
+4.  Which HTML tag is used to insert an image?
+5.  What is the use of the tag?
+6.  Which HTML tag is used to create a hyperlink?
+7.  What is an HTML attribute?
+8.  What is the difference between ordered and unordered lists?
+9.  Which CSS property changes the background colour?
+10. What is the use of the font-size property?
+11. What is a CSS selector?
+12. Which symbol is used for an ID selector?
+13. What is JavaScript?
+14. What is a variable in JavaScript?
+15. Which keyword is used to declare a constant?
+16. What is the use of alert() in JavaScript?
+17. What is the purpose of console.log()?
+18. What is a JavaScript function?
+19. What is the DOM?
+20. Which HTML tag is used to create a table row?
+21. Differentiate between HTML and HTML5.
+22. Explain the difference between
+    and tags.
+23. Differentiate between block-level and inline elements with examples.
+24. Explain the difference between ordered and unordered lists in HTML.
+25. What is the difference between HTML id and class attributes?
+26. Differentiate between inline, internal and external CSS.
+27. Explain the difference between class and ID selectors in CSS.
+28. What is the CSS Box Model?
+29. Differentiate between margin and padding.
+30. Explain the use of color, background-color and font-family
+    properties.
+32. Explain the difference between (loose equality) and (strict equality).
+33. What are JavaScript data types? Give any four examples.
+34. Differentiate between if-else and switch statements.
+35. What is the difference between getElementById() and querySelector()?
+36. Explain the basic structure of an HTML document with a suitable
+    example.
+37. Explain different types of HTML lists. Demonstrate ordered,
+    unordered and description lists with examples.
+38. What are HTML forms? Explain the use of input, label, textarea,
+    select and button elements with examples.
+39. Explain different types of CSS selectors with suitable examples.
+    Discuss element, class, ID, universal and grouping selectors.
+40. Explain the CSS Box Model in detail with a neat diagram and suitable
+    example.
+41. Explain JavaScript variables and data types with suitable examples.
+    Differentiate between var, let and const.
+42. Explain JavaScript operators. Discuss arithmetic, assignment,
+    comparison and logical operators with examples.
+43. Explain JavaScript conditional statements. Discuss if, if-else,
+    nested if and switch with examples.
+44. Explain JavaScript loops. Discuss for, while and do-while loops with
+    suitable examples.
+45. Explain JavaScript functions. Discuss function declaration, function
+    calling, function expression and arrow functions with suitable examples.
+46. Create a student registration form using HTML. Include name, email,
+    password, gender, course selection and submit button. Apply basic
+    CSS styling.
+47. Write a JavaScript program to perform addition, subtraction,
+    multiplication and division of two numbers. Display the results
+    using an alert box.
+48. Create an HTML webpage containing a heading, paragraph, image,
+    hyperlink and a table. Apply CSS to make the webpage attractive.
+49. Write a JavaScript program to find the largest among three numbers
+    using conditional statements.
+50. Create a simple webpage with a button. Write JavaScript code to
+    change the heading text and background colour when the button is
+    clicked.
